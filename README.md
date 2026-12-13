@@ -1,58 +1,78 @@
-# EA35 NORTHERN WATCH : préparer DCS pour rejoindre le serveur (TEST 001)
+# EA35 NORTHERN WATCH — Téléchargements
 
-Serveur : **EA35 NORTHERN WATCH**. Le mot de passe vous est donné en privé par EA35 : il n'est écrit nulle part ici.
+**CLOSED BETA · 13 décembre 2026**
 
-Tout se fait dans votre dossier **Saved Games\DCS** (exemple : `C:\Users\<vous>\Saved Games\DCS`). Le dossier d'installation de DCS n'est jamais modifié.
+Retrouvez ici les modules et mods nécessaires pour rejoindre notre serveur DCS **EA35 NORTHERN WATCH**. OvGME est facultatif. Les versions compatibles et les packs EA35 sont confirmés par le staff sur Discord.
 
----
+## 1. Prérequis
 
-## 1. OBLIGATOIRE : sans ces éléments, DCS refuse l'accès au serveur
+| Élément | Téléchargement |
+|---|---|
+| DCS World et carte Kola | [Digital Combat Simulator](https://www.digitalcombatsimulator.com/) / gestionnaire de modules |
+| F/A-18C Hornet officiel (pour voler en Hornet C ou D) | [Boutique Eagle Dynamics](https://www.digitalcombatsimulator.com/en/shop/modules/) / gestionnaire de modules |
+| SRS (radio, référence testée 2.4.1.0) | [Télécharger SRS](https://github.com/ciribob/DCS-SimpleRadioStandalone/releases) |
 
-| Élément | Où l'obtenir | Installation |
+## 2. Mods communautaires
+
+Téléchargez les mods depuis les sources des auteurs. **La dernière version disponible n'est pas nécessairement celle du serveur** : confirmez la version avec le staff EA35. Si vous disposez déjà des bonnes versions, ne les réinstallez pas.
+
+| Mod | Source / accès | Installation |
 |---|---|---|
-| Carte **Kola** (Eagle Dynamics, payant) | [Boutique ED](https://www.digitalcombatsimulator.com/en/shop/terrains/) | Module Manager de DCS |
-| **F/A-18C Hornet** (Eagle Dynamics, payant) | [Boutique ED](https://www.digitalcombatsimulator.com/en/shop/modules/) | Module Manager de DCS |
-| **SRS** (radio) | [Page officielle (GitHub Ciribob)](https://github.com/ciribob/DCS-SimpleRadioStandalone/releases) | Installeur officiel |
-| **VSN F-35** | [Page officielle VSN (forum ED)](https://forum.dcs.world/topic/147247-vsn-flyable-aircraft-mods) | Dossier `VSN_F35` dans `Saved Games\DCS\Mods\aircraft` |
-| **UH-60L Black Hawk** | [Page officielle de l'auteur](https://www.patreon.com/posts/uh60l-mod-2-0-138859868) | Dossier `uh60l` dans `Saved Games\DCS\Mods\aircraft` |
-| **Civil Aircraft Mod** | [Site officiel CAM](https://cam.em-key.de/) | Extraire le .7z, dossier `Civil Aircraft Mod` dans `Saved Games\DCS\Mods\aircraft` |
-| **GrinnelliDesigns Air Show Assets** | [ED User Files](https://www.digitalcombatsimulator.com/en/files/3302379/) | Dossier dans `Saved Games\DCS\Mods\tech` |
-| **SAM Sites Asset Pack** | [Page officielle (forum ED)](https://forum.dcs.world/topic/275571-sam-sites-asset-pack) | Dossier `SAMSitesAssetPack` dans `Saved Games\DCS\Mods\tech` |
-| **Military Assets Pack Switzerland** | Transmis en privé par EA35 aux membres EA11 autorisés (diffusion publique interdite par ses auteurs). Demandez-le sur le Discord EA11. | Archive prête pour OvGME, ou dossier `SPTR - Military Assets Pack SWITZERLAND_1K910` dans `Saved Games\DCS\Mods\tech` |
+| UH-60L Black Hawk | [Téléchargements officiels](https://github.com/Kinkkujuustovoileipa/uh-60l/releases) (archive du mod, pas le ZIP Source code) | Saved Games, selon notice auteur |
+| Civil Aircraft Mod | [Site auteur](https://cam.em-key.de/) · [Forum](https://forum.dcs.world/topic/339882-civil-aircraft-mod-cam/) | Mods/aircraft |
+| VSN F-35 | [Catalogue VSN](https://filedn.eu/ldmvNCjOtAfkbhMFc1BTA2f/VSN_html_Links/VSN_MODS.html) · [Forum VSN](https://forum.dcs.world/topic/147247-vsn-flyable-aircraft-mods) | Mods/aircraft ; confirmer la version avec le staff, éviter les doublons avec Alpine Lightning |
+| GrinnelliDesigns Air Show Assets | [Fiche DCS référencée](https://www.digitalcombatsimulator.com/en/files/3302379/) (disponibilité à confirmer) | Mods/tech, selon notice auteur |
+| SAM Sites Asset Pack (2SAP) | [Forum auteur / téléchargement](https://forum.dcs.world/topic/275571-sam-sites-asset-pack-a-3d-assets-mod-to-populate-you-sam-sites-farp-and-other-bases/) | Mods/tech |
+| Military Assets Pack Switzerland (SPTR) | Demander au staff EA35 ; accès réservé aux membres EA11 autorisés | Mods/tech, selon notice du pack |
 
-Ces mods appartiennent à leurs auteurs. EA35 n'a pas le droit de les redistribuer : téléchargez-les à leur source officielle.
-Vous pouvez les installer **avec OvGME** (racine `Saved Games\DCS`) ou **à la main** (copie des dossiers aux emplacements indiqués).
-Si vous les avez déjà, rien à refaire.
+Le pack suisse est une dépendance des missions actuelles. Contactez le staff avant de vous connecter si vous ne disposez pas de ce pack.
 
-## 2. HORNET D BIPLACE (seulement pour les deux places F/A-18D EA35)
+## 3. Avions EA35
 
-1. Cellule **EA35 Hornet D** : installeur EA35 HORNET D CLIENT R3, transmis par EA35 (il contient des éléments VSN non redistribuables publiquement).
-2. Mods EA35 ci-dessous : **[téléchargement (dernière version)](https://github.com/EA35-Development/NW-MODS/releases/latest)**, sans compte GitHub.
+### F/A-18D — Northern Watch 3.4.0-NW-CB01 (TEST)
 
-| Archive | Contenu | Version |
-|---|---|---|
-| `EA35_ea35-hornet-d-v2_3.4.0-CB01.zip` | cockpit arrière et OBSERVER SYNC | 3.4.0-CB01 |
-| `EA35_ea35-hornet-d-v2_3.4.0-CB01_REGLAGES_INITIAUX.zip` | réglages initiaux (une seule fois) | 3.4.0-CB01 |
-| `EA35_ea35-hornet-d-srs-fix_1.0.0-TEST.zip` | correctif radio SRS du Hornet D | 1.0.0-TEST |
+> **Important : les trois anciens ZIP de la release TEST-001 ne sont plus la procédure d'installation actuelle. Ne pas les installer par-dessus la nouvelle version.**
 
-**Avec OvGME** : copiez les deux archives `..._3.4.0-CB01.zip` et `..._srs-fix_...zip` **sans les décompresser** dans le dossier des mods de votre configuration OvGME (racine `Saved Games\DCS`), puis activez-les. Pour revenir en arrière, désactivez-les.
+- Pack actuel : demander au staff EA35. Le pack assemblé incluant la cellule V10 a été contrôlé techniquement ; aucun téléchargement public de ce pack complet n'est ouvert ici.
+- [Cellule originale Josh-109 V10 autonome — forum auteur](https://forum.dcs.world/topic/276799-vsn-fa-18d-hornet-with-fa-18c-cockpit/) (si nécessaire ; ne pas prendre la variante CJS).
+- Cockpit arrière 3.4.0, OBSERVER SYNC 3.4.0 et correctif SRS 1.0.0-TEST.
+- Le module officiel F/A-18C est indispensable.
+- Radio observateur et synchronisation des deux postes : validation multijoueur en cours.
 
-**Sans OvGME** : décompressez chaque archive et copiez le contenu du dossier obtenu (`Mods`, `Scripts`) dans `Saved Games\DCS`. Pour revenir en arrière, supprimez les dossiers copiés.
+#### Installation du pack complet assemblé
 
-**Réglages initiaux** : seulement si `Saved Games\DCS\Scripts\EA35_Sync\EA35_Sync_config.lua` n'existe pas. Décompressez l'archive, puis copiez son dossier `Scripts` dans `Saved Games\DCS`. Ne la confiez pas à OvGME.
+1. Fermer DCS. Sauvegarder les anciens fichiers EA35 concernés, les réglages personnels et Scripts/Export.lua. Mettre les anciennes versions incompatibles de côté.
+2. Extraire le ZIP. Dans le dossier extrait, repérer Mods et Scripts. Copier ces deux dossiers dans le profil DCS actif (Saved Games/DCS), en acceptant la fusion des dossiers. Ne pas copier dans le répertoire principal d'installation de DCS.
+3. Ouvrir Saved Games/DCS/Scripts/Export.lua avec le Bloc-notes. Créer ce fichier s'il n'existe pas. Ajouter le bloc suivant à la fin, uniquement s'il n'est pas déjà présent. Ne supprimer aucune ligne SRS ou Tacview.
 
-## 3. OPTIONNEL
+~~~lua
+-- ===== EA35 SYNC BEGIN =====
+pcall(function() local lfs = require('lfs'); dofile(lfs.writedir()..[[Scripts\EA35_Sync\EA35_Sync.lua]]) end)
+-- ===== EA35 SYNC END =====
+~~~
 
-Aucun élément optionnel n'est publié pour l'instant. Les livrées EA35 attendent l'accord de leurs auteurs.
+4. Enregistrer. Lancer DCS et SRS.
 
-## 4. Rejoindre
+Pour un pack complet déjà assemblé, aucun téléchargement séparé de la cellule n'est nécessaire. Si le staff vous fournit un pack de compléments sans cellule, suivre ses instructions spécifiques.
 
-1. Lancez **SRS**, puis **DCS**.
-2. **MULTIJOUEUR** : recherchez `EA35`, choisissez **EA35 NORTHERN WATCH**, puis **REJOINDRE**.
-3. Saisissez le mot de passe transmis par EA35.
+**Synchronisation des écrans :** dans Scripts/EA35_Sync/EA35_Sync_config.lua, le paramètre peer doit désigner l'adresse de l'autre PC sur au moins un des deux postes. Utiliser une liaison VPN commune déjà configurée et autorisée ; demander au staff en cas de doute. Ne pas publier vos adresses personnelles. Le partage des écrans n'est pas automatique via le serveur DCS avec cette version.
 
-## Vérifier les fichiers
+### F-35A EA35 — Alpine Lightning
 
-`certutil -hashfile <archive>.zip SHA256` doit donner la valeur de `SHA256SUMS.txt`. Le contenu exact de chaque archive est listé dans `INVENTAIRE_OVGME.txt`.
+Version identifiée : EA35_ALPINE_LIGHTNING_V0_4_2. Demander au staff le pack compatible. Le catalogue VSN de la section 2 n'est pas un téléchargement de la version EA35.
 
-Version TEST. Un problème : signalez-le à EA35 sur Discord.
+## 4. Installation manuelle ou OvGME
+
+- **Manuelle :** extraire les archives et copier Mods et, le cas échéant, Scripts dans Saved Games/DCS. Suivre la notice de chaque auteur lorsque son arborescence diffère.
+- **OvGME (facultatif) :** utiliser une configuration dont la racine est Saved Games/DCS, et importer uniquement les packs dont l'arborescence est compatible. Ne pas installer le même mod simultanément à la main et via OvGME. L'activation/désactivation du dernier pack Hornet D via OvGME reste à valider.
+- Dans les deux cas, le branchement Export.lua du F/A-18D reste manuel, pour préserver SRS et Tacview.
+
+## 5. Rejoindre Northern Watch
+
+1. Lancer SRS et DCS.
+2. Dans MULTIJOUEUR, rechercher **EA35 NORTHERN WATCH**.
+3. Saisir le mot de passe transmis en privé par EA35.
+
+Les livrées seront mises à disposition selon les autorisations des auteurs. En cas de difficulté, communiquer une capture et la version installée dans le salon assistance du Discord EA35.
+
+**Crédits :** Eagle Dynamics, VSN, Josh-109, Strider32 et les auteurs de chaque mod communautaire. Les fichiers tiers restent soumis à leurs conditions de distribution.
